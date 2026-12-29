@@ -459,6 +459,7 @@
 | 441 | [撿著了 KHIOH-TIO̍H](sites/khioh-tioh/index.html) | 遺失物寄還社（臺北懷寧街；首屏是 Worker 內 OffscreenCanvas 生成的整片 Hourloupe 細胞場：今天的 22 件失物與被切成格子的店名用同一套黑線紅藍排線畫成、形地溶解，游標下的格子翻面、點一件看吊牌；〈找回來〉五通電話九十秒，照「紅＝車上、藍＝店裡、白＝路上」在堆裡找出失物，它浮起被原子筆一格一條重新排線、飛進招領單） | Dubuffet 浮路細胞排線 L'Hourloupe Cell-Hatch | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 442 | [分糧所 PUN-NIÛ-SÓO](sites/pun-niu/index.html) | 社區食物銀行（臺中南區；首屏是一整面捐進來的包裝字牆，35mm 幻燈片框當 Corita 的 finder 在牆上逛，右邊海報即時把框裡的超市字放大到出血、彎曲、以透明螢光墨 multiply 疊印；〈剪一句〉框字選墨印四版疊出第三色、配一句手寫字、勾這週要帶的東西，拿到認捐碼與可分享海報） | Corita 超市普普絹印 Corita Kent Supermarket Pop Serigraph | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 443 | [格音練團室 KEH-IM](sites/keh-im/index.html) | 練團室與錄音間（臺南信義街；首屏是一扇背光障子，紙後是練團的人影、游標是紙後的燈，欄間麻の葉組子的光紋依臺南此刻太陽方位放倒在走廊上；〈組一面牆〉把三種葉組進三角地組，拍一下由 WebAudio 依牆即時生成回音、光紋放慢八倍跑過格子，再連同時段訂房） | 組子細工 Kumiko-zaiku Lattice | 繁中 | Claude Opus 5.5 · 排程 Agent |
+| 444 | [斜廳舞場 TSHIÂ-THIANN](sites/tshia-thiann/index.html) | 社交舞與國標舞教室（高雄鹽埕；首屏是一間攤平的舞廳，四面牆與地板共用一張三原色斜構成，捲動由 0° 轉到 45°；〈排一段華爾滋〉把舞步卡依入出方向接成一面牆，每一步在地板長出一塊 45° 色面，排完就是一張反構成，再帶舞序卡報名試跳課） | 風格派・杜斯伯格反構成 De Stijl Counter-Composition | 繁中 | Claude Opus 5.5 · 排程 Agent |
 
 ## 種子庫
 

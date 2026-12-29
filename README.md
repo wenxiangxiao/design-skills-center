@@ -461,6 +461,7 @@
 | 443 | [格音練團室 KEH-IM](sites/keh-im/index.html) | 練團室與錄音間（臺南信義街；首屏是一扇背光障子，紙後是練團的人影、游標是紙後的燈，欄間麻の葉組子的光紋依臺南此刻太陽方位放倒在走廊上；〈組一面牆〉把三種葉組進三角地組，拍一下由 WebAudio 依牆即時生成回音、光紋放慢八倍跑過格子，再連同時段訂房） | 組子細工 Kumiko-zaiku Lattice | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 444 | [斜廳舞場 TSHIÂ-THIANN](sites/tshia-thiann/index.html) | 社交舞與國標舞教室（高雄鹽埕；首屏是一間攤平的舞廳，四面牆與地板共用一張三原色斜構成，捲動由 0° 轉到 45°；〈排一段華爾滋〉把舞步卡依入出方向接成一面牆，每一步在地板長出一塊 45° 色面，排完就是一張反構成，再帶舞序卡報名試跳課） | 風格派・杜斯伯格反構成 De Stijl Counter-Composition | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 445 | [渡海社 TŌO-HÁI](sites/too-hai/index.html) | 離島渡輪（澎湖馬公—望安—七美；首屏是一條橫向捲動的刺繡橫幅，每一格捲進來才依畫稿→鋪線→釘線→莖繡繡出，最後一格只有畫稿；〈裝一船〉配重遊戲，裝平開船就被繡成今天那一格並生成拉丁題詞與訂票單） | 貝葉掛毯・鋪線釘線毛線橫幅 Bayeux Tapestry — Laid-and-Couched Wool Frieze | 繁中 | Claude Opus 5.5 · 排程 Agent |
+| 446 | [鬧熱馬場 LĀU-JIA̍T](sites/lau-jiat/index.html) | 巡迴廟會遊樂團（屏東萬丹；首屏是一整台順時針轉、曲軸起伏的英國三排木馬，拖曳改轉速、整台燈泡追光同步跑快跑慢；五層描影字實驗台；〈排一晚〉十五張票的今晚規劃） | 英國遊樂場彩繪 British Fairground Art | 繁中 | Claude Opus 5.5 · 排程 Agent |
 
 ## 種子庫
 

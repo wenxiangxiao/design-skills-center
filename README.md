@@ -465,6 +465,7 @@
 | 447 | [青皮徵信社 TSHENN-PHUÊ](sites/tshenn-phue/index.html) | 家族徵信社（基隆仁愛區；首屏是一整本 Marber 網格封面、影像區是逆光百葉窗；點書脊抽出書、形變成整本封面；〈破一案〉翻線索封面、手電筒照鉛筆註記、選推論，破案裝訂成書放回書架；委託頁同一張封面三尺寸即時排版） | 企鵝平裝 Marber 網格 Penguin Marber Grid | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 448 | [好勢電器修理 HÓ-SÈ](sites/ho-se/index.html) | 小家電修理行（嘉義光彩街；整站是一塊四階綠點陣掌機螢幕：開機捲落店標、俯視店內用方向鍵走去問師傅；〈報修冒險〉四題對話選單填報修單、單號收進背包；可捲動街區地圖從公園站走到店門） | 四階綠點陣掌機 DMG 4-Shade Dot-Matrix | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 449 | [發穎種子行 PUH-ÍNN](sites/puh-inn/index.html) | 種子行（臺北萬華環河南路；首屏是店門口當季四幅並掛：發芽／長葉／開花／結籽，蛋彩粉彩地、中軸長出螺旋花冠與黃金角種子盤、白話字沿螺旋漂；〈配一包〉最多四種種子放進長盆，四幅即時長出、判詞說水與日頭合不合、合得攏藍黃才對合成綠；種子與店十二幅小圖版） | 希爾瑪・阿夫・克林特〈十大幅〉靈性抽象 Hilma af Klint — The Ten Largest | 繁中 | Claude Opus 5.5 · 排程 Agent |
+| 450 | [標準杯盤出租行 PIAU-TSÚN](sites/piau-tsun/index.html) | 喜宴杯盤出租行（臺南西門路；首屏是型錄畫〈Nature morte No. 1〉：十一件器物平塗霧面、側面與頂面同畫，依序滑上桌、相靠即長出共用輪廓、重疊 multiply 成第三色、落在黃金分割規線上；〈擺一桌〉拖器物上桌讓它們聯姻，得到編號靜物與租借單、網址可分享；十二種器物型錄） | 純粹主義・器物型靜物 Purisme — Objets-types & Mariage des contours | 繁中 | Claude Opus 5.5 · 排程 Agent |
 
 ## 種子庫
 

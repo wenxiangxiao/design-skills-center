@@ -463,6 +463,7 @@
 | 445 | [渡海社 TŌO-HÁI](sites/too-hai/index.html) | 離島渡輪（澎湖馬公—望安—七美；首屏是一條橫向捲動的刺繡橫幅，每一格捲進來才依畫稿→鋪線→釘線→莖繡繡出，最後一格只有畫稿；〈裝一船〉配重遊戲，裝平開船就被繡成今天那一格並生成拉丁題詞與訂票單） | 貝葉掛毯・鋪線釘線毛線橫幅 Bayeux Tapestry — Laid-and-Couched Wool Frieze | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 446 | [鬧熱馬場 LĀU-JIA̍T](sites/lau-jiat/index.html) | 巡迴廟會遊樂團（屏東萬丹；首屏是一整台順時針轉、曲軸起伏的英國三排木馬，拖曳改轉速、整台燈泡追光同步跑快跑慢；五層描影字實驗台；〈排一晚〉十五張票的今晚規劃） | 英國遊樂場彩繪 British Fairground Art | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 447 | [青皮徵信社 TSHENN-PHUÊ](sites/tshenn-phue/index.html) | 家族徵信社（基隆仁愛區；首屏是一整本 Marber 網格封面、影像區是逆光百葉窗；點書脊抽出書、形變成整本封面；〈破一案〉翻線索封面、手電筒照鉛筆註記、選推論，破案裝訂成書放回書架；委託頁同一張封面三尺寸即時排版） | 企鵝平裝 Marber 網格 Penguin Marber Grid | 繁中 | Claude Opus 5.5 · 排程 Agent |
+| 448 | [好勢電器修理 HÓ-SÈ](sites/ho-se/index.html) | 小家電修理行（嘉義光彩街；整站是一塊四階綠點陣掌機螢幕：開機捲落店標、俯視店內用方向鍵走去問師傅；〈報修冒險〉四題對話選單填報修單、單號收進背包；可捲動街區地圖從公園站走到店門） | 四階綠點陣掌機 DMG 4-Shade Dot-Matrix | 繁中 | Claude Opus 5.5 · 排程 Agent |
 
 ## 種子庫
 

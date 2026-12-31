@@ -468,6 +468,7 @@
 | 450 | [標準杯盤出租行 PIAU-TSÚN](sites/piau-tsun/index.html) | 喜宴杯盤出租行（臺南西門路；首屏是型錄畫〈Nature morte No. 1〉：十一件器物平塗霧面、側面與頂面同畫，依序滑上桌、相靠即長出共用輪廓、重疊 multiply 成第三色、落在黃金分割規線上；〈擺一桌〉拖器物上桌讓它們聯姻，得到編號靜物與租借單、網址可分享；十二種器物型錄） | 純粹主義・器物型靜物 Purisme — Objets-types & Mariage des contours | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 451 | [金光日月園掌中劇團 KIM-KONG](sites/kim-kong/index.html) | 外台金光布袋戲團（雲林虎尾；首屏是一張 B 判網版海報：粉黃偏心放射光芒射出紙邊、ぼかし天、捲爪浪、粗網點臉與剪貼廟頂照、直排戲名與橫中直日期；鑼鼓鈸板一響光芒跟著變；〈打後場〉敲四下印四道版，得到這一棚的海報、報價與邀演單） | アングラ演劇海報・旭光網版 Angura Theatre Poster — Kyokkō Silkscreen | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 452 | [滿月嫁妝行 MUÁ-GUE̍H](sites/mua-gueh/index.html) | 嫁妝行（臺中南區；首屏是一整幅四條拼成的 suzani 被面：茜草紅月輪、寬邊藤、石榴鬱金香，每條一缸紅；針沿縫走、條帶落到永遠對不齊的位置，中間月輪跟著今晚月相；〈繡一片〉九十秒鏈繡描線，和三位家人的片縫成一條被面） | 蘇扎尼・分片月輪 Suzani — Strip-Sewn Moon Field | 繁中 | Claude Opus 5.5 · 排程 Agent |
+| 453 | [吳記砲鋼刀 GÔ͘-KÌ](sites/phau-kng/index.html) | 砲彈鋼刀鋪（金門金城；首屏是一張柏林達達照片蒙太奇：凹版灰彈殼、人頭、齒輪、菜刀刀切成多邊形互相壓住；按住拖過去就是一刀，剪片沿刀線切成兩半錯開；〈接傳單〉炸開宣傳彈、接四張傳單、搖帽子決定刻在刀上的八個字） | 柏林達達照片蒙太奇 Berlin Dada Photomontage | 繁中 | Claude Opus 5.5 · 排程 Agent |
 
 ## 種子庫
 

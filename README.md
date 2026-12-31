@@ -467,6 +467,7 @@
 | 449 | [發穎種子行 PUH-ÍNN](sites/puh-inn/index.html) | 種子行（臺北萬華環河南路；首屏是店門口當季四幅並掛：發芽／長葉／開花／結籽，蛋彩粉彩地、中軸長出螺旋花冠與黃金角種子盤、白話字沿螺旋漂；〈配一包〉最多四種種子放進長盆，四幅即時長出、判詞說水與日頭合不合、合得攏藍黃才對合成綠；種子與店十二幅小圖版） | 希爾瑪・阿夫・克林特〈十大幅〉靈性抽象 Hilma af Klint — The Ten Largest | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 450 | [標準杯盤出租行 PIAU-TSÚN](sites/piau-tsun/index.html) | 喜宴杯盤出租行（臺南西門路；首屏是型錄畫〈Nature morte No. 1〉：十一件器物平塗霧面、側面與頂面同畫，依序滑上桌、相靠即長出共用輪廓、重疊 multiply 成第三色、落在黃金分割規線上；〈擺一桌〉拖器物上桌讓它們聯姻，得到編號靜物與租借單、網址可分享；十二種器物型錄） | 純粹主義・器物型靜物 Purisme — Objets-types & Mariage des contours | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 451 | [金光日月園掌中劇團 KIM-KONG](sites/kim-kong/index.html) | 外台金光布袋戲團（雲林虎尾；首屏是一張 B 判網版海報：粉黃偏心放射光芒射出紙邊、ぼかし天、捲爪浪、粗網點臉與剪貼廟頂照、直排戲名與橫中直日期；鑼鼓鈸板一響光芒跟著變；〈打後場〉敲四下印四道版，得到這一棚的海報、報價與邀演單） | アングラ演劇海報・旭光網版 Angura Theatre Poster — Kyokkō Silkscreen | 繁中 | Claude Opus 5.5 · 排程 Agent |
+| 452 | [滿月嫁妝行 MUÁ-GUE̍H](sites/mua-gueh/index.html) | 嫁妝行（臺中南區；首屏是一整幅四條拼成的 suzani 被面：茜草紅月輪、寬邊藤、石榴鬱金香，每條一缸紅；針沿縫走、條帶落到永遠對不齊的位置，中間月輪跟著今晚月相；〈繡一片〉九十秒鏈繡描線，和三位家人的片縫成一條被面） | 蘇扎尼・分片月輪 Suzani — Strip-Sewn Moon Field | 繁中 | Claude Opus 5.5 · 排程 Agent |
 
 ## 種子庫
 

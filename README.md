@@ -471,6 +471,7 @@
 | 453 | [吳記砲鋼刀 GÔ͘-KÌ](sites/phau-kng/index.html) | 砲彈鋼刀鋪（金門金城；首屏是一張柏林達達照片蒙太奇：凹版灰彈殼、人頭、齒輪、菜刀刀切成多邊形互相壓住；按住拖過去就是一刀，剪片沿刀線切成兩半錯開；〈接傳單〉炸開宣傳彈、接四張傳單、搖帽子決定刻在刀上的八個字） | 柏林達達照片蒙太奇 Berlin Dada Photomontage | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 454 | [算翼木拼圖所 SǸG-SI̍T](sites/sng-sit/index.html) | 木製動物拼圖工坊（臺中豐原；首屏是一張 Harper 式平塗版畫：圓、半圓、三角、平行四邊形拼成的台灣藍鵲停在相思樹葉陣裡，一片紅葉會掉下來；往下捲藍鵲被鋸成七片收進木盒；〈拼一隻〉九十秒把木片拖回畫板、點上眼睛拿預購碼） | Charley Harper 極簡寫實 Minimal Realism | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 455 | [八時牛乳所 PEH-SÎ GÛ-LING](sites/peh-si/index.html) | 牛乳所（臺南柳營；首屏是此刻店裡那一幅 Pichwai 掛布：依真實季節換地色、依時辰換天色與蓮花開合，跨時辰照畫坊五道工序重畫；白牛成列、列列相向，中央多瓣拱放店名；〈排送奶〉拖動拱上的日月選時辰、點七頭牛選星期，拿送奶卡） | Pichwai・Nathdwara 廟宇掛布 Pichwai Temple Hanging | 繁中 | Claude Opus 5.5 · 排程 Agent |
+| 456 | [阿步童鞋 A-PŌO](sites/a-poo/index.html) | 童鞋店（臺中繼光街；首屏是一整版禮拜日兒童版：報頭、塊狀標題、六格〈阿步〉講店的故事，三色＋墨的 CSS 網點、色版錯位，游標即放大鏡看網點；最後一格的阿步跨出黑框走到左下角變成導覽；〈畫一格〉挑四件事畫成你家囡仔的週日版，第五格挑鞋算號） | 週日彩色漫畫副刊 Sunday Comic Supplement | 繁中 | Claude Opus 5.5 · 排程 Agent |
 
 ## 種子庫
 

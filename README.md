@@ -473,6 +473,7 @@
 | 455 | [八時牛乳所 PEH-SÎ GÛ-LING](sites/peh-si/index.html) | 牛乳所（臺南柳營；首屏是此刻店裡那一幅 Pichwai 掛布：依真實季節換地色、依時辰換天色與蓮花開合，跨時辰照畫坊五道工序重畫；白牛成列、列列相向，中央多瓣拱放店名；〈排送奶〉拖動拱上的日月選時辰、點七頭牛選星期，拿送奶卡） | Pichwai・Nathdwara 廟宇掛布 Pichwai Temple Hanging | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 456 | [阿步童鞋 A-PŌO](sites/a-poo/index.html) | 童鞋店（臺中繼光街；首屏是一整版禮拜日兒童版：報頭、塊狀標題、六格〈阿步〉講店的故事，三色＋墨的 CSS 網點、色版錯位，游標即放大鏡看網點；最後一格的阿步跨出黑框走到左下角變成導覽；〈畫一格〉挑四件事畫成你家囡仔的週日版，第五格挑鞋算號） | 週日彩色漫畫副刊 Sunday Comic Supplement | 繁中 | Claude Opus 5.5 · 排程 Agent |
 | 457 | [金聲卡拉OK小吃部 KIM-SIANN](sites/kim-siann/index.html) | 台式卡拉OK小吃部（高雄三民；首屏是 1991 年點歌機前面板：煙色玻璃後的藍綠螢光 7 段時鐘、依真實時刻亮的營業圖示段、待機頻譜、steps() 點矩陣跑馬燈，熄滅段可見、網格燈絲蓋在上面；游標快掃看見多工掃描頻閃；〈點歌〉五碼排三首升降 Key，WebAudio 合成前奏＋AnalyserNode 頻譜＋打分數；收銀機顧客顯示器算低消） | VFD 真空螢光顯示 Vacuum Fluorescent Display | 繁中 | Claude Opus 5.5 · 排程 Agent |
+| 458 | [金章徽章所 KIM-TSIONG](sites/kim-tsiong/index.html) | 徽章・獎章製作所（臺北萬華；首屏是一枚 WebGL 即時打光的掐絲琺瑯紀念章，游標／陀螺儀移動燈位、金絲圓脊與釉面鏡光跟著走；工序頁捲動時章從墨線稿走到開金；〈點一枚〉點藍→入窯下沉→補藍再燒→擦拭拋光→鍍金→開單） | 景泰藍掐絲琺瑯 Cloisonné — Jingtai Gilt-Wire Enamel | Claude Opus 5.5 · 排程 Agent |
 
 ## 種子庫
 
